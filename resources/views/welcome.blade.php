@@ -1,4 +1,8 @@
 @extends('layout.app')
+@section('styles')
+    <!-- Video Hero CSS -->
+    <link rel="stylesheet" href="{{ asset('web/css/video-hero.css') }}">
+@endsection
 @section('content')
     <div class="info-bar">
         <div class="container">
@@ -21,124 +25,32 @@
         </div>
     </div>
 
-    <!-- Slider Start -->
-    <section class="slider_01">
-        <div class="rev_slider_wrapper">
-            <div id="rev_slider_1" class="rev_slider fullwidthabanner" style="display:none;" data-version="5.4.1">
-                <ul>
-                    <li data-index="rs-3046" data-transition="random-premium" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="Power3.easeInOut" data-easeout="Power3.easeInOut" data-masterspeed="1000"  data-thumb=""  data-rotate="0"  data-saveperformance="off"  data-title="" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
-                        <img src="{{ asset('web/images/slider/slider1.png') }}"  alt=""  data-bgposition="left center" data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg" data-no-retina>
-                        
-
-
-                        <div class="tp-caption ws_nowrap heebo"
-                            data-x="['left','left','center','center']" 
-                            data-hoffset="['0','0','0','0']" 
-
-                            data-y="['middle','middle','middle','middle']" 
-                            data-voffset="['-4','-4','-4','-4']" 
-
-                            data-fontsize="['62','62','62','42']"
-                            data-fontweight="['700','700','700','700']"
-                            data-lineheight="['72','72','72','52']"
-                            data-width="['630','630','95%','95%']"
-                            data-height="none"
-                            data-whitespace="normal"
-                            data-color="['#FFFFFF','#FFFFFF','#FFFFFF','#FFFFFF']"
-
-                            data-type="text" 
-                            data-responsive_offset="off" 
-
-                            data-frames='[{"delay":1300,"speed":600,"frame":"0","from":"x:-50px;opacity:0;","to":"o:1;","ease":"power3.inOut"},{"delay":"wait","speed":300,"frame":"999","to":"auto:auto;","ease":"power3.inOut"}]'
-
-                            data-textAlign="['left','left','center','center']"
-                            data-paddingtop="['0','0','0','0']"
-                            data-paddingright="['0','0','0','0']"
-                            data-paddingbottom="['0','0','0','0']"
-                            data-paddingleft="['0','0','0','0']"
-                            data-marginleft="['0','0','0','0']"
-
-                            >Desarrollamos <br>bioinsumos que transforman.
+    <!-- Video Hero Section Start -->
+    <section class="video-hero-section">
+        <div class="video-container">
+            <video id="heroVideo" class="hero-video" muted loop playsinline preload="metadata">
+                <source src="{{ asset('web/videos/carrusel1.mp4') }}" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="video-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="hero-text mt-5">
+                            <h2 class="hero-title">Desarrollamos <br>bioinsumos que transforman.</h2>
+                            <div class="hero-buttons">
+                                <a href="{{ route('about') }}" class="lab_btn_1">Aprende más</a>
                             </div>
-                        <div class="tp-caption tp-resizeme"
-                            data-x="['left','left','center','center']" 
-                            data-hoffset="['0','0','0','0']" 
-
-                            data-y="['middle','middle','middle','middle']" 
-                            data-voffset="['177','177','177','147']" 
-
-                            data-width="['100%','100%','100%','100%']"
-                            data-height="none"
-
-                            data-type="html" 
-                            data-responsive_offset="off" 
-
-                            data-frames='[{"delay":1400,"speed":1000,"frame":"0","from":"y:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;opacity:0;","mask":"x:0px;y:[100%];s:inherit;e:inherit;","to":"o:1;","ease":"power2.inOut"},{"delay":"wait","speed":300,"frame":"999","to":"auto:auto;","ease":"power3.inOut"}]'
-                            
-                            data-textAlign="['left','left','center','center']"
-                            data-marginleft="['0','0','0','0']"
-
-                            ><a href="{{ route('about') }}" class="lab_btn_1">Aprende más</a></div>
-
-                    </li>
-                    <li data-index="rs-3047" data-transition="random-premium" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="Power3.easeInOut" data-easeout="Power3.easeInOut" data-masterspeed="1000"  data-thumb=""  data-rotate="0"  data-saveperformance="off"  data-title="" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
-                        <img src="{{ asset('web/images/slider/slider2.png') }}"  alt=""  data-bgposition="left center" data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg" data-no-retina>
-                        
-                        <div class="tp-caption ws_nowrap heebo"
-                            data-x="['left','left','center','center']" 
-                            data-hoffset="['0','0','0','0']" 
-
-                            data-y="['middle','middle','middle','middle']" 
-                            data-voffset="['-4','-4','-4','-4']" 
-
-                            data-fontsize="['62','62','62','42']"
-                            data-fontweight="['700','700','700','700']"
-                            data-lineheight="['72','72','72','52']"
-                            data-width="['630','630','95%','95%']"
-                            data-height="none"
-                            data-whitespace="normal"
-                            data-color="['#FFFFFF','#FFFFFF','#FFFFFF','#FFFFFF']"
-
-                            data-type="text" 
-                            data-responsive_offset="off" 
-
-                            data-frames='[{"delay":1300,"speed":600,"frame":"0","from":"x:-50px;opacity:0;","to":"o:1;","ease":"power3.inOut"},{"delay":"wait","speed":300,"frame":"999","to":"auto:auto;","ease":"power3.inOut"}]'
-
-                            data-textAlign="['left','left','center','center']"
-                            data-paddingtop="['0','0','0','0']"
-                            data-paddingright="['0','0','0','0']"
-                            data-paddingbottom="['0','0','0','0']"
-                            data-paddingleft="['0','0','0','0']"
-                            data-marginleft="['0','0','0','0']"
-
-                            >Alta producción misma excelencia</div>
-                        <div class="tp-caption tp-resizeme"
-                            data-x="['left','left','center','center']" 
-                            data-hoffset="['0','0','0','0']" 
-
-                            data-y="['middle','middle','middle','middle']" 
-                            data-voffset="['177','177','177','147']" 
-
-                            data-width="['100%','100%','100%','100%']"
-                            data-height="none"
-
-                            data-type="html" 
-                            data-responsive_offset="off" 
-
-                            data-frames='[{"delay":1400,"speed":1000,"frame":"0","from":"y:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;opacity:0;","mask":"x:0px;y:[100%];s:inherit;e:inherit;","to":"o:1;","ease":"power2.inOut"},{"delay":"wait","speed":300,"frame":"999","to":"auto:auto;","ease":"power3.inOut"}]'
-                            
-                            data-textAlign="['left','left','center','center']"
-                            data-marginleft="['0','0','0','0']"
-
-                            ><a href="{{ route('tecnology') }}" class="lab_btn_1">Aprende más</a></div>
-
-                    </li>
-                    
-                </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-    <!-- Slider End -->
+    <!-- Video Hero Section End -->
     
     <!-- About Section Start -->    
     <section class="aboutSection">
@@ -426,5 +338,109 @@ function showTeamModal(teamId) {
         }
     });
 }
+
+// Forzar reproducción del video hero - Ejecutar después de que todo cargue
+window.addEventListener('load', function() {
+    const video = document.getElementById('heroVideo');
+    
+    if (!video) {
+        console.error('Video element not found');
+        return;
+    }
+    
+    console.log('Video element found');
+    console.log('Video source:', video.querySelector('source').src);
+    console.log('Video dimensions:', {
+        width: video.offsetWidth,
+        height: video.offsetHeight,
+        visible: video.offsetParent !== null
+    });
+    console.log('Video computed style:', {
+        display: window.getComputedStyle(video).display,
+        visibility: window.getComputedStyle(video).visibility,
+        opacity: window.getComputedStyle(video).opacity,
+        zIndex: window.getComputedStyle(video).zIndex
+    });
+    
+    // Asegurar que el video tenga volumen en 0
+    video.volume = 0;
+    video.muted = true;
+    
+    // Eventos de diagnóstico
+    video.addEventListener('loadstart', () => console.log('Video: Cargando...'));
+    video.addEventListener('loadedmetadata', () => console.log('Video: Metadata cargada'));
+    video.addEventListener('loadeddata', () => console.log('Video: Datos cargados'));
+    video.addEventListener('canplay', () => console.log('Video: Listo para reproducir'));
+    video.addEventListener('canplaythrough', () => console.log('Video: Puede reproducir completo'));
+    video.addEventListener('playing', () => console.log('Video: ✓ REPRODUCIENDO'));
+    video.addEventListener('pause', () => console.log('Video: Pausado'));
+    video.addEventListener('waiting', () => console.log('Video: Esperando buffer...'));
+    video.addEventListener('error', function(e) {
+        console.error('Video ERROR:', video.error);
+        console.error('Error code:', video.error ? video.error.code : 'unknown');
+        console.error('Error message:', video.error ? video.error.message : 'unknown');
+    });
+    
+    // Función para intentar reproducir
+    function tryToPlay() {
+        console.log('Intentando reproducir video...');
+        
+        const playPromise = video.play();
+        
+        if (playPromise !== undefined) {
+            playPromise.then(() => {
+                console.log('✓ Video reproduciéndose correctamente!');
+            }).catch(error => {
+                console.warn('Autoplay bloqueado:', error.message);
+                console.log('Esperando interacción del usuario...');
+                
+                // Mostrar mensaje al usuario
+                const overlay = document.querySelector('.video-overlay');
+                const playButton = document.createElement('div');
+                playButton.style.cssText = 'position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(178,210,53,0.9);color:white;padding:20px 40px;border-radius:50px;cursor:pointer;font-size:18px;font-weight:bold;z-index:100;';
+                playButton.innerHTML = '▶ Reproducir Video';
+                playButton.onclick = function() {
+                    video.play();
+                    playButton.remove();
+                };
+                overlay.appendChild(playButton);
+                
+                // También intentar en cualquier click
+                document.addEventListener('click', function() {
+                    video.play().then(() => {
+                        if (playButton.parentNode) playButton.remove();
+                    }).catch(e => console.log('Click play failed:', e));
+                }, { once: true });
+            });
+        }
+    }
+    
+    // Cargar el video explícitamente
+    console.log('Cargando video...');
+    video.load();
+    
+    // Intentar reproducir cuando el video esté listo
+    video.addEventListener('canplaythrough', function() {
+        console.log('Video listo (canplaythrough event)');
+        setTimeout(tryToPlay, 200);
+    }, { once: true });
+    
+    // Reiniciar el video cuando termine
+    video.addEventListener('ended', function() {
+        console.log('Video terminado, reiniciando...');
+        video.currentTime = 0;
+        video.play();
+    });
+    
+    // Forzar recarga si no carga después de 3 segundos
+    setTimeout(function() {
+        if (video.readyState === 0) {
+            console.warn('Video no cargó después de 3 segundos, forzando recarga...');
+            video.load();
+            setTimeout(tryToPlay, 500);
+        }
+    }, 3000);
+});
 </script>
 @endsection
+

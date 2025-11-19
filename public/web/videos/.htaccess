@@ -1,0 +1,25 @@
+# Configuración MIME types para videos
+<IfModule mod_mime.c>
+    AddType video/mp4 .mp4 .m4v
+    AddType video/webm .webm
+    AddType video/ogg .ogv .ogg
+</IfModule>
+
+# Habilitar compresión para videos
+<IfModule mod_deflate.c>
+    SetOutputFilter DEFLATE
+    SetEnvIfNoCase Request_URI \.(?:mp4|m4v|webm|ogv|ogg)$ no-gzip dont-vary
+</IfModule>
+
+# Configurar caché para videos
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType video/mp4 "access plus 1 month"
+    ExpiresByType video/webm "access plus 1 month"
+</IfModule>
+
+# Permitir rango de bytes (importante para videos)
+<IfModule mod_headers.c>
+    Header set Accept-Ranges bytes
+</IfModule>
+

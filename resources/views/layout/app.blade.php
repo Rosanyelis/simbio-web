@@ -46,6 +46,8 @@
         <!-- Favicon Icon -->
         <link rel="icon"  type="image/png" href="{{ asset('web/images/favicon.png') }}">
         <!-- Favicon Icon -->
+        
+        @yield('styles')
     </head>
     <body>
 
